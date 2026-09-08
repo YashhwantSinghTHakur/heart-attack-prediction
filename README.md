@@ -83,15 +83,3 @@ Pelin KOZ - [@pelinkoz](https://github.com/pelinkoz) - pel0652@gmail.com
 [stars-url]: https://github.com/alperrkilic/heart-attack-prediction/stargazers
 [issues-url]: https://github.com/alperrkilic/heart-attack-prediction/issues
 [license-url]: https://github.com/alperrkilic/heart-attack-prediction/blob/master/LICENSE.txt
-
-
-<!-- Contact Links -->
-
-[linkedin-url]: https://www.linkedin.com/in/bayram-alper-kilic/
-[linkedin2-url]: https://www.linkedin.com/in/pelin-koz-5a2874222/
-
-[github1-url]:https://github.com/alperrkilic
-[github2-url]: https://github.com/pelinkoz
-
-[gmail1-url]: mailto:alperkilicbusiness@gmail.com
-[gmail2-url]: mailto:pel0652@gmail.com
