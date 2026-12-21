@@ -11,6 +11,15 @@
 
 # About
 
+> **Educational analysis only.** This notebook is not a validated clinical tool. Some experiments fit scaling, Lasso selection or PCA on the full dataset before splitting. Reported scores from these experiments may be optimistic.
+
+## Review the analysis
+
+Open [the notebook](heart-attack-prediction.ipynb) alongside the supplied CSV files. Inspect preprocessing and split order before comparing models. The contributor credits and upstream links below are retained.
+
+For a new evaluation, split records before fitting transformations. Fit preprocessing and feature selection inside each training fold using a scikit-learn pipeline. Reserve the final holdout for one evaluation and report uncertainty, class balance and calibration. Confirm data provenance before redistribution.
+
+
 This project aims to predict the likelihood of a heart attack using a data set that includes various health and lifestyle factors. The prediction is based on the identification of key features that contribute significantly to the assessment of heart attack risk.
 
 ## Features
